@@ -2,9 +2,10 @@
 
 The simple http client use the java logging. Here is a short description in order to get the log messages on the Android platform.
 
+I found this solution:
+
 [http://stackoverflow.com/questions/4561345/how-to-configure-java-util-logging-on-android](http://stackoverflow.com/questions/4561345/how-to-configure-java-util-logging-on-android)
 
-My prefered method is the create new handler in the Android project:
 
 First: Create a new handler class:
 ```java
